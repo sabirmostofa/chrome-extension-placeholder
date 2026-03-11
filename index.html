@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BattleRadar</title>
+    <style>
+      :root {
+        --bg: #0f1720;
+        --panel: #162332;
+        --text: #e7edf5;
+        --muted: #a9b9cb;
+        --line: #2b3b4e;
+        --accent: #49a2ff;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Segoe UI", Roboto, Arial, sans-serif;
+        color: var(--text);
+        background: linear-gradient(160deg, #0b121a 0%, var(--bg) 60%, #111c29 100%);
+      }
+
+      .wrap {
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 24px;
+      }
+
+      .card {
+        width: min(760px, 100%);
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 28px;
+        box-shadow: 0 16px 40px rgba(0, 0, 0, 0.3);
+      }
+
+      h1 {
+        margin: 0 0 10px;
+        font-size: 2rem;
+      }
+
+      p {
+        margin: 0 0 12px;
+        line-height: 1.55;
+        color: var(--muted);
+      }
+
+      .links {
+        margin-top: 18px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+
+      .btn {
+        display: inline-block;
+        text-decoration: none;
+        color: #06203d;
+        background: var(--accent);
+        font-weight: 600;
+        padding: 10px 14px;
+        border-radius: 8px;
+      }
+
+      .btn.secondary {
+        color: var(--text);
+        background: transparent;
+        border: 1px solid var(--line);
+      }
+
+      footer {
+        margin-top: 16px;
+        font-size: 0.9rem;
+        color: #8ea0b5;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="card">
+        <h1>BattleRadar</h1>
+        <p>
+          BattleRadar is a Chrome extension that reads World of Warships replay data locally and
+          shows current-match player stats.
+        </p>
+        <p>
+          No native helper is required. Replay files stay on the user's machine, and only extracted
+          roster/stat lookup data is used for API enrichment.
+        </p>
+
+        <div class="links">
+          <a class="btn" href="privacy.html">Privacy Policy</a>
+          <a class="btn secondary" href="https://github.com" rel="noopener noreferrer">Project Home</a>
+        </div>
+
+        <footer>Last updated: March 10, 2026</footer>
+      </section>
+    </main>
+  </body>
+</html>

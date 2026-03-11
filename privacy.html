@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BattleRadar Privacy Policy</title>
+    <style>
+      :root {
+        --bg: #f4f7fb;
+        --panel: #ffffff;
+        --text: #1f2a37;
+        --muted: #4c5d70;
+        --line: #d6dde7;
+        --accent: #0f5db8;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      }
+
+      .wrap {
+        width: min(900px, 100%);
+        margin: 0 auto;
+        padding: 28px 18px 40px;
+      }
+
+      .card {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 26px;
+      }
+
+      h1 {
+        margin-top: 0;
+        margin-bottom: 6px;
+      }
+
+      h2 {
+        margin-top: 24px;
+        margin-bottom: 8px;
+        font-size: 1.1rem;
+      }
+
+      p,
+      li {
+        color: var(--muted);
+        line-height: 1.6;
+      }
+
+      ul {
+        margin: 8px 0 0 18px;
+        padding: 0;
+      }
+
+      a {
+        color: var(--accent);
+      }
+
+      .meta {
+        margin: 0 0 16px;
+        font-size: 0.95rem;
+      }
+
+      .back {
+        display: inline-block;
+        margin-top: 20px;
+        font-weight: 600;
+        text-decoration: none;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="card">
+        <h1>Privacy Policy</h1>
+        <p class="meta"><strong>BattleRadar</strong> - Last updated: March 10, 2026</p>
+
+        <h2>Overview</h2>
+        <p>
+          BattleRadar is designed to process World of Warships replay information locally in your
+          browser extension environment.
+        </p>
+
+        <h2>What Data Is Processed</h2>
+        <ul>
+          <li>Selected replay folder handle permission (stored locally in your browser).</li>
+          <li>Replay metadata and roster details parsed from local `.wowsreplay` files.</li>
+          <li>User settings such as region and refresh preferences.</li>
+        </ul>
+
+        <h2>How Data Is Used</h2>
+        <ul>
+          <li>To detect current match participants.</li>
+          <li>To request player/ship statistics from official Wargaming API endpoints.</li>
+          <li>To render the in-extension monitor UI.</li>
+        </ul>
+
+        <h2>Data Sharing</h2>
+        <p>
+          Replay files are not uploaded. Only the minimum extracted identifiers needed for stats
+          lookup are sent to external APIs. BattleRadar does not sell personal data.
+        </p>
+
+        <h2>Storage</h2>
+        <p>
+          Settings, cached monitor state, and replay folder handle references are stored locally
+          using Chrome extension storage and IndexedDB.
+        </p>
+
+        <h2>Contact</h2>
+        <p>
+          If you have privacy questions, provide a support contact email or project page here
+          before publishing.
+        </p>
+
+        <a class="back" href="index.html">&larr; Back to Home</a>
+      </section>
+    </main>
+  </body>
+</html>
